@@ -5,6 +5,23 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Travel • GO-CA-TION™</title>
     <link rel="stylesheet" href="../style.css">
+    <style>
+        .trip-gallery { max-width: 1100px; margin: 2.5rem auto; padding: 0 1.25rem; }
+        .trip-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.25rem; }
+        .trip-card {
+            display: block; overflow: hidden; border-radius: 8px;
+            color: inherit; background: #fff; text-decoration: none;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, .12);
+        }
+        .trip-card img { display: block; width: 100%; aspect-ratio: 16 / 10; object-fit: cover; }
+        .trip-card-copy { padding: 1rem; }
+        .trip-card h3 { margin: 0 0 .35rem; }
+        .trip-card p { margin: 0; color: #555; }
+        .trip-card:hover h3, .trip-card:focus-visible h3 { text-decoration: underline; }
+        .trip-card:focus-visible { outline: 3px solid #0066cc; outline-offset: 3px; }
+        @media (max-width: 850px) { .trip-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+        @media (max-width: 520px) { .trip-grid { grid-template-columns: 1fr; } }
+    </style>
 </head>
 
 
@@ -52,63 +69,81 @@
         </section>
 
 
-        <!-- FEATURED TRAVEL -->
-        <section class="featured">
-            <h2>Featured Travel Story</h2>
-            <div class="featured-item">
-                <h3>Adena Mansion &amp; Gardens — Chillicothe, Ohio</h3>
-                <p>A hilltop home, terraced gardens, and early Ohio history—with Gocation Life photos and ideas for a return visit.</p>
-                <a href="../travel/adena-mansion-gardens/">Explore Adena Mansion &amp; Gardens</a>
-            </div>
-
-
-            <div class="featured-item">
-                <h3>Circleville Pumpkin Show 2026 — Circleville, Ohio</h3>
-                <p>Get oriented with confirmed 2026 dates, parade times, official visitor maps, and Mike and Sherry’s downtown preview drive before the show takes over.</p>
-                <a href="../travel/circleville-pumpkin-show-2026/">Plan for the 2026 Circleville Pumpkin Show and watch the drive</a>
-            </div>
-
-            <div class="featured-item">
-                <h3>How to Get to the Circleville Pumpkin Show — 2026 Driving Guide</h3>
-                <p>Ride the major approaches into Circleville with Mike and Sherry, then confirm current traffic controls before show day.</p>
-                <a href="../travel/circleville-pumpkin-show-directions-2026/">Compare the approaches and watch the 2026 driving guide</a>
-            </div>
-
-
-            <div class="featured-item">
-                <h3>Hayden Run Falls — Columbus, Ohio</h3>
-                <p>We went looking for a waterfall oasis in the middle of the city—and found a little pocket of Hocking Hills in Columbus.</p>
-                <a href="../travel/hayden-run-falls/">Explore Hayden Run Falls</a>
-            </div>
-
-            <div class="featured-item">
-                <h3>Fair at New Boston — Springfield, Ohio</h3>
-                <p>Come along on our 38-minute living-history walkthrough, with artisan tents, encampments, return ideas, and an ATWW antique stop nearby.</p>
-                <a href="../travel/fair-at-new-boston/">Explore the Fair at New Boston</a>
-            </div>
-            <div class="featured-item">
-                <h3>Malabar Farm State Park — Lucas, Ohio</h3>
-                <p>Watch our cannon reenactment and wagon ride Shorts, then explore the farm's story, return ideas, and an ATWW antique opportunity in Mansfield.</p>
-                <a href="../travel/malabar-farm/">Explore Malabar Farm State Park</a>
-            </div>
-            <div class="featured-item">
-                <h3>Conkles Hollow — Hocking Hills, Ohio</h3>
-                <p>A cool, easier gorge walk with a creek, deep shade, and towering cliff faces.</p>
-                <a href="../travel/conkles-hollow/">Explore Conkles Hollow</a>
-            </div>
-
-            <div class="featured-item">
-                <h3>Buzzard’s Roost — Chillicothe, Ohio</h3>
-                <p>Our viewpoint hike became an unfinished Gocation after recent rain left the natural trail too muddy.</p>
-                <a href="../travel/buzzards-roost/">Explore Buzzard’s Roost</a>
-            </div>
-
-            <div class="featured-item">
-                <h3>Hannaway Covered Bridge — Lancaster, Ohio</h3>
-                <p>An unusual historic bridge still standing at its original Clear Creek crossing.</p>
-                <a href="../travel/hannaway-covered-bridge/">Explore Hannaway Covered Bridge</a>
+        <section class="trip-gallery" aria-labelledby="destinations">
+            <h2 id="destinations">Explore Ohio</h2>
+            <div class="trip-grid">
+                <a class="trip-card" href="../travel/malabar-farm/">
+                    <img src="../images/malabar-farm-wagon.jpg" alt="" decoding="async">
+                    <div class="trip-card-copy">
+                        <h3>Malabar Farm State Park</h3>
+                        <p>Lucas, Ohio</p>
+                    </div>
+                </a>
+                <a class="trip-card" href="../travel/adena-mansion-gardens/">
+                    <img src="../images/adena-mansion-flag-raising.jpg" alt="" decoding="async">
+                    <div class="trip-card-copy">
+                        <h3>Adena Mansion &amp; Gardens</h3>
+                        <p>Chillicothe, Ohio</p>
+                    </div>
+                </a>
+                <a class="trip-card" href="../travel/hayden-run-falls/">
+                    <img src="../images/codex-clipboard-89477ff8-f152-46ac-9d79-a4f49b16a442.png" alt="" decoding="async">
+                    <div class="trip-card-copy">
+                        <h3>Hayden Run Falls</h3>
+                        <p>Columbus, Ohio</p>
+                    </div>
+                </a>
+                <a class="trip-card" href="../travel/conkles-hollow/">
+                    <img src="../images/conkles-hollow-lower-gorge.png" alt="" loading="lazy" decoding="async">
+                    <div class="trip-card-copy">
+                        <h3>Conkles Hollow</h3>
+                        <p>Hocking Hills, Ohio</p>
+                    </div>
+                </a>
+                <a class="trip-card" href="../travel/buzzards-roost/">
+                    <img src="../images/buzzards-roost.jpg" alt="" loading="lazy" decoding="async">
+                    <div class="trip-card-copy">
+                        <h3>Buzzard’s Roost</h3>
+                        <p>Chillicothe, Ohio</p>
+                    </div>
+                </a>
+                <a class="trip-card" href="../travel/hannaway-covered-bridge/">
+                    <img src="../images/hannaway-covered-bridge.png" alt="" loading="lazy" decoding="async">
+                    <div class="trip-card-copy">
+                        <h3>Hannaway Covered Bridge</h3>
+                        <p>Lancaster, Ohio</p>
+                    </div>
+                </a>
+                <a class="trip-card" href="../travel/fair-at-new-boston/">
+                    <img src="../images/fair-at-new-boston-2026.jpg" alt="" loading="lazy" decoding="async">
+                    <div class="trip-card-copy">
+                        <h3>Fair at New Boston</h3>
+                        <p>Springfield, Ohio</p>
+                    </div>
+                </a>
             </div>
         </section>
+
+        <section class="trip-gallery" aria-labelledby="past-events">
+            <h2 id="past-events">Past Events</h2>
+            <div class="trip-grid">
+                <a class="trip-card" href="../travel/circleville-pumpkin-show-2026/">
+                    <img src="../images/circleville-pumpkin-show-2026.jpg" alt="" loading="lazy" decoding="async">
+                    <div class="trip-card-copy">
+                        <h3>2026 Circleville Pumpkin Show Preview</h3>
+                        <p>Circleville, Ohio</p>
+                    </div>
+                </a>
+                <a class="trip-card" href="../travel/circleville-pumpkin-show-directions-2026/">
+                    <img src="../images/circleville-pumpkin-show-directions-2026.jpg" alt="" loading="lazy" decoding="async">
+                    <div class="trip-card-copy">
+                        <h3>2026 Pumpkin Show Driving Guide</h3>
+                        <p>Circleville, Ohio</p>
+                    </div>
+                </a>
+            </div>
+        </section>
+
 <section class="playlist-embeds">
     <h2>Gocation Life Playlists</h2>
     <p class="playlist-intro">Watch calm-travel stories from Ohio waterfalls, mills, Americana, roadside stops, and more.</p>
@@ -167,9 +202,6 @@
             allowfullscreen>
         </iframe>
     </div>
-
-
-</section>
 
 
 </section>
