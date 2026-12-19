@@ -54,6 +54,12 @@ nav ul li a.active {
     text-decoration: underline;
 }
 
+@media (max-width: 600px) {
+    .nav-wrap nav ul {
+        flex-wrap: wrap;
+    }
+}
+
 /* HAMBURGER MENU (HIDDEN ON DESKTOP) */
 .hamburger {
     display: none;
